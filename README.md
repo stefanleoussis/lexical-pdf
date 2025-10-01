@@ -276,6 +276,7 @@ await exportToPdf(editor, { compression: "SLOW" });
 ```
 
 **When to use each:**
+
 - **NONE**: Large documents where file size isn't a concern
 - **FAST**: Quick exports, email attachments, draft documents
 - **MEDIUM**: General purpose, good balance of quality and size
@@ -296,7 +297,9 @@ try {
 ### React with Custom Styling
 
 ```tsx
-{/* Custom button with children */}
+{
+  /* Custom button with children */
+}
 <DownloadPDFPlugin
   filename="styled-document.pdf"
   containerClassName="flex items-center gap-2"
@@ -307,15 +310,17 @@ try {
     <DownloadIcon size={16} />
     Download PDF
   </div>
-</DownloadPDFPlugin>
+</DownloadPDFPlugin>;
 
-{/* Default button with custom icon styling */}
+{
+  /* Default button with custom icon styling */
+}
 <DownloadPDFPlugin
   filename="custom-icon.pdf"
   iconSize={20}
   iconColor="#ef4444"
   iconStrokeWidth={2.5}
-/>
+/>;
 ```
 
 ## How It Works
@@ -358,9 +363,10 @@ For server-side PDF generation, consider:
 
 This package requires:
 
-- `lexical`: ^0.12.0 || ^0.13.0 || ^0.14.0 (always required)
-- `react`: ^18.0.0 (only for React component usage)
-- `@lexical/react`: ^0.12.0 (only for React component usage)
+- `lexical`: >=0.12.0 <1.0.0 (always required)
+- `@lexical/html`: >=0.12.0 <1.0.0 (always required)
+- `react`: ^18.0.0 || ^19.0.0 (only for React component usage)
+- `@lexical/react`: >=0.12.0 <1.0.0 (only for React component usage)
 - `lucide-react`: ^0.200.0 (only for React component usage)
 
 ## Contributing
@@ -376,6 +382,24 @@ This package requires:
 MIT © Stefan Leoussis
 
 ## Changelog
+
+### 0.1.3
+
+- **Breaking Fix**: Move @lexical/html to peerDependencies to prevent version conflicts
+
+### 0.1.2
+
+- **Security Fix**: Update jsPDF to v3.0.3 (fixes moderate/high security vulnerabilities)
+- Update all dependencies to latest versions for better security and compatibility
+- Update development dependencies: TypeScript 5.9.3, React 19, Node types 22.9.1
+- Improve peer dependency constraints: lexical >=0.12.0 <1.0.0
+- Support both React 18 and React 19
+- Fix Lexical editor state compatibility issues
+
+### 0.1.1
+
+- Fix peer dependency compatibility with newer Lexical versions (now supports >=0.12.0)
+- Support for Lexical v0.35.0 and beyond
 
 ### 0.1.0
 
