@@ -1,4 +1,13 @@
+## ⭐ If you find this useful, please consider starring the repo!
+It helps others discover the project and motivates continued development.
+
+🤝 **Looking for contributors!** Whether it's bug fixes, new features, or documentation improvements, all contributions are welcome. See [Contributing](#contributing) below to get started.
+
+
 # lexical-pdf
+[![npm version](https://img.shields.io/npm/v/lexical-pdf.svg)](https://www.npmjs.com/package/lexical-pdf)
+[![npm downloads](https://img.shields.io/npm/dm/lexical-pdf.svg)](https://www.npmjs.com/package/lexical-pdf)
+[![license](https://img.shields.io/npm/l/lexical-pdf.svg)](https://github.com/stefanleoussis/lexical-pdf/blob/main/LICENSE)
 
 Convert Lexical editor content to PDF with ease in the browser. This package provides both a core function for any frontend framework (Vue, Svelte, Angular, vanilla JS) and a ready-to-use React component.
 
@@ -10,6 +19,7 @@ Convert Lexical editor content to PDF with ease in the browser. This package pro
 - 🎨 **Customizable**: Configure page size, orientation, scaling, and more
 - 🔒 **Type Safe**: Full TypeScript support with comprehensive types
 - 📦 **Lightweight**: Minimal dependencies, optional React support
+
 
 ## Installation
 
@@ -371,6 +381,16 @@ This package requires:
 
 ## Contributing
 
+Contributions are welcome! Here are some areas where we'd especially appreciate help:
+
+- 🐛 **Bug fixes** - Found an issue? PRs welcome!
+- ✨ **New features** - Pagination support, more export formats, better compression algorithms
+- 🧩 **Framework components** - Vue, Angular, Svelte components (we currently only have React)
+- 📚 **Documentation** - Examples, tutorials, translations
+- 🧪 **Testing** - Unit tests and integration tests
+- 🎨 **Styling options** - More customization for the React component
+
+### How to Contribute
 1. Fork the repository
 2. Create your feature branch: `git checkout -b feature/amazing-feature`
 3. Commit your changes: `git commit -m 'Add amazing feature'`
