@@ -403,6 +403,11 @@ MIT © Stefan Leoussis
 
 ## Changelog
 
+### 0.1.4
+
+- Update @lexical/html and @lexical/react to v0.38.2 for latest features and bug fixes
+- Improved stability and compatibility with Lexical ecosystem
+
 ### 0.1.3
 
 - **Breaking Fix**: Move @lexical/html to peerDependencies to prevent version conflicts
