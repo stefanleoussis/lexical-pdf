@@ -1,10 +1,11 @@
 ## ⭐ If you find this useful, please consider starring the repo!
+
 It helps others discover the project and motivates continued development.
 
 🤝 **Looking for contributors!** Whether it's bug fixes, new features, or documentation improvements, all contributions are welcome. See [Contributing](#contributing) below to get started.
 
-
 # lexical-pdf
+
 [![npm version](https://img.shields.io/npm/v/lexical-pdf.svg)](https://www.npmjs.com/package/lexical-pdf)
 [![npm downloads](https://img.shields.io/npm/dm/lexical-pdf.svg)](https://www.npmjs.com/package/lexical-pdf)
 [![license](https://img.shields.io/npm/l/lexical-pdf.svg)](https://github.com/stefanleoussis/lexical-pdf/blob/main/LICENSE)
@@ -19,7 +20,6 @@ Convert Lexical editor content to PDF with ease in the browser. This package pro
 - 🎨 **Customizable**: Configure page size, orientation, scaling, and more
 - 🔒 **Type Safe**: Full TypeScript support with comprehensive types
 - 📦 **Lightweight**: Minimal dependencies, optional React support
-
 
 ## Installation
 
@@ -391,6 +391,7 @@ Contributions are welcome! Here are some areas where we'd especially appreciate 
 - 🎨 **Styling options** - More customization for the React component
 
 ### How to Contribute
+
 1. Fork the repository
 2. Create your feature branch: `git checkout -b feature/amazing-feature`
 3. Commit your changes: `git commit -m 'Add amazing feature'`
@@ -402,6 +403,10 @@ Contributions are welcome! Here are some areas where we'd especially appreciate 
 MIT © Stefan Leoussis
 
 ## Changelog
+
+### 0.1.5
+
+- Updated jspdf from ^3.0.3 to ^4.0.0 to avoid security vulnerabilities.
 
 ### 0.1.4
 
