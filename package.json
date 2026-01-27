@@ -1,6 +1,6 @@
 {
   "name": "lexical-pdf",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "type": "module",
   "description": "Convert Lexical editor content to PDF - Core function and React component",
   "main": "dist/core/index.js",
